@@ -1,3 +1,42 @@
+Let's consider a project where there are books and their authors, all belonging to a publishing house. 
+
+Let's assume that our entities for the database tables are as follows.
+
+```csharp
+public class Publisher
+{
+    public int Id { get; set; }
+
+    public string Name { get; set; }
+
+    public IEnumerable<Book> Books { get; set; }
+}
+```
+
+```csharp
+public class Book
+{
+    public int Id { get; set; }
+
+    public string Name { get; set; }
+
+    public Author Author { get; set; }
+
+}
+```
+
+```csharp
+public class Author
+{
+    public int Id { get; set; }
+
+    public string Name { get; set; }
+
+    public string Surname { get; set; }
+}
+```
+Now, let's examine how we can intelligently perform a `Where` operation when fetching data from these tables.
+
 Let's assume the name of our object is `PublisherSearchRequest`.
 
 1. It must be signed with `IWhereClause`.
