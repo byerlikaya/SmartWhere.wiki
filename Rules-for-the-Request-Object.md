@@ -53,7 +53,7 @@ public class PublisherSearchRequest : IWhereClause
     [WhereClause]
     public int Id { get; set; }
 
-    [WhereClause(PropertyName = "Name"]
+    [WhereClause(PropertyName = "Name")]
     public string PublisherName { get; set; }
 
     [WhereClause("Book.Name")]
@@ -62,4 +62,26 @@ public class PublisherSearchRequest : IWhereClause
     [WhereClause("Books.Author.Name")]
     public string AuthorName { get; set; }
 }
+```
+Of course, the fields in our entities and DTO's will have different names. Let's examine how we can define them.
+
+We mentioned that we should mark our properties with WhereClause. Let's look at the methods to specify which entity field corresponds to the WhereClause property for indicating different field names.
+
+If the property name is the same in both the entity and the DTO;
+```csharp
+[WhereClause]
+public int Id { get; set; }
+```
+If the property name is different in the entity and the DTO;
+
+`PropertyName` should be the same as the property name in the entity
+
+```csharp
+[WhereClause(PropertyName = "Name")]
+public string PublisherName { get; set; }
+```
+Or
+```csharp
+[WhereClause("Name")]
+public string PublisherName { get; set; }
 ```
