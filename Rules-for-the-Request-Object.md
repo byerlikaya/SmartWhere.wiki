@@ -65,6 +65,8 @@ public class PublisherSearchRequest : IWhereClause
 ```
 Of course, the fields in our entities and DTO's will have different names. Let's examine how we can define them.
 
+# WhereClause Attribute
+
 We mentioned that we should mark our properties with WhereClause. Let's look at the methods to specify which entity field corresponds to the WhereClause property for indicating different field names.
 
 If the property name is the same in both the entity and the DTO;
