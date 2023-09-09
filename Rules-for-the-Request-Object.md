@@ -107,3 +107,52 @@ public string PublisherName { get; set; }
 [WhereClause("Name", Method = Method.EndsWith)]
 public string PublisherName { get; set; }
 ```
+If the field we want to query is located in sub-tables, in this case, we have rules for defining `Name` for `WhereClause`.
+
+# Name Rules
+
+When we want to query for `Id` and `Name` from the `Publisher` table, we make the definitions as explained in the examples above.
+
+```csharp
+public class Publisher
+{
+    public int Id { get; set; }
+
+    public string Name { get; set; }
+
+    public IEnumerable<Book> Books { get; set; }
+}
+
+public class Book
+{
+    public int Id { get; set; }
+
+    public string Name { get; set; }
+
+    public Author Author { get; set; }
+
+}
+
+public class Author
+{
+    public int Id { get; set; }
+
+    public string Name { get; set; }
+
+    public string Surname { get; set; }
+}
+```
+If we want to query based on the Name field within the Books list under Publisher;
+
+```csharp
+[WhereClause("Book.Name")]
+```
+Here, in the `'Book.Name'` definition, 'Book' can be the name of an Entity or a Property, for example, `'Books.Name'`.
+
+Similarly, if we want to query based on a property in the Author object under Book;
+
+```csharp
+[WhereClause("Book.Author.Name")]
+```
+
+> For now, we can go up to 3 levels, but work is ongoing for a fully flexible structure.
