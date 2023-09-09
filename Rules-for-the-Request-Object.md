@@ -87,3 +87,18 @@ Or
 [WhereClause("Name")]
 public string PublisherName { get; set; }
 ```
+Properties with `WhereClause` work with the 'and' operator by default in queries. We can set the `WhereClauseOperator` property for the 'or' operator
+```csharp
+[WhereClause(WhereClauseOperator.Or)]
+public int Id{ get; set; }
+```
+
+```csharp
+[WhereClause("Name", WhereClauseOperator.Or)]
+public string PublisherName { get; set; }
+```
+
+```csharp
+[WhereClause(PropertyName = "Name", WhereClauseOperator = WhereClauseOperator.Or)]
+public string PublisherName { get; set; }
+```
