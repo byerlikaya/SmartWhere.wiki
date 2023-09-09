@@ -164,5 +164,5 @@ Similarly, if we want to query based on a property in the Author object under Bo
 ```csharp
 [WhereClause("Book.Author.Name")]
 ```
-
+## Note
 > For now, we can go up to 3 levels, but work is ongoing for a fully flexible structure.
