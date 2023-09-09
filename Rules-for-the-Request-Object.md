@@ -1,7 +1,6 @@
 Let's consider a project where there are books and their authors, all belonging to a publishing house. 
 
 Let's assume that our entities for the database tables are as follows.
-
 ```csharp
 public class Publisher
 {
@@ -12,7 +11,6 @@ public class Publisher
     public IEnumerable<Book> Books { get; set; }
 }
 ```
-
 ```csharp
 public class Book
 {
@@ -24,7 +22,6 @@ public class Book
 
 }
 ```
-
 ```csharp
 public class Author
 {
@@ -40,13 +37,10 @@ Now, let's examine how we can intelligently perform a `Where` operation when fet
 Let's assume the name of our object is `PublisherSearchRequest`.
 
 1. It must be signed with `IWhereClause`.
-
 ```csharp
  public class PublisherSearchRequest : IWhereClause
 ```
-
 2. The properties we want to use for conditions must be marked with the `WhereClause` attribute.
-
 ```csharp
 public class PublisherSearchRequest : IWhereClause
 {
@@ -82,7 +76,6 @@ If the property name is different in the entity and the DTO;
 [WhereClause(PropertyName = "Name")]
 public string PublisherName { get; set; }
 ```
-Or
 ```csharp
 [WhereClause("Name")]
 public string PublisherName { get; set; }
@@ -92,13 +85,25 @@ Properties with `WhereClause` work with the 'and' operator by default in queries
 [WhereClause(WhereClauseOperator.Or)]
 public int Id{ get; set; }
 ```
-
 ```csharp
 [WhereClause("Name", WhereClauseOperator.Or)]
 public string PublisherName { get; set; }
 ```
-
 ```csharp
 [WhereClause(PropertyName = "Name", WhereClauseOperator = WhereClauseOperator.Or)]
+public string PublisherName { get; set; }
+```
+String properties with `WhereClause` are queried by default using the `Contains` method in queries. If desired, we can perform this using the 
+`StartsWith` and `EndsWith` methods.
+```csharp
+[WhereClause(method: Method.StartsWith)]
+public string Name { get; set; }
+```
+```csharp
+[WhereClause("Name", Method = Method.StartsWith)]
+public string PublisherName { get; set; }
+```
+```csharp
+[WhereClause("Name", Method = Method.EndsWith)]
 public string PublisherName { get; set; }
 ```
