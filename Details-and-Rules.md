@@ -1,3 +1,5 @@
+# Scenario
+
 Let's consider a project where there are books and their authors, all belonging to a publishing house. 
 
 Let's assume that our entities for the database tables are as follows.
@@ -34,6 +36,8 @@ public class Author
 ```
 Now, let's examine how we can intelligently perform a `Where` operation when fetching data from these tables.
 
+# Request
+
 Let's assume the name of our object is `PublisherSearchRequest`.
 
 1. It must be signed with `IWhereClause`.
@@ -63,6 +67,8 @@ Of course, the fields in our entities and DTO's will have different names. Let's
 
 We mentioned that we should mark our properties with WhereClause. Let's look at the methods to specify which entity field corresponds to the WhereClause property for indicating different field names.
 
+## Name
+
 If the property name is the same in both the entity and the DTO;
 ```csharp
 [WhereClause]
@@ -80,6 +86,8 @@ public string PublisherName { get; set; }
 [WhereClause("Name")]
 public string PublisherName { get; set; }
 ```
+## WhereClauseOperator 
+
 Properties with `WhereClause` work with the 'and' operator by default in queries. We can set the `WhereClauseOperator` property for the 'or' operator
 ```csharp
 [WhereClause(WhereClauseOperator.Or)]
@@ -93,6 +101,8 @@ public string PublisherName { get; set; }
 [WhereClause(PropertyName = "Name", WhereClauseOperator = WhereClauseOperator.Or)]
 public string PublisherName { get; set; }
 ```
+## Method
+
 String properties with `WhereClause` are queried by default using the `Contains` method in queries. If desired, we can perform this using the 
 `StartsWith` and `EndsWith` methods.
 ```csharp
