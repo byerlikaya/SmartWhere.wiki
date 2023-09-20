@@ -1,4 +1,4 @@
-# Welcome to the SmartWhere wiki!
+# Welcome to the SmartWhere Wiki
 
 It intelligently filters a sequence of items in a simple and practical way.
 
