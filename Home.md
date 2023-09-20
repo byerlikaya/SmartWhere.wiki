@@ -1,8 +1,8 @@
-**Welcome to the SmartWhere wiki!**
+# Welcome to the SmartWhere wiki!
 
 It intelligently filters a sequence of items in a simple and practical way.
 
-**SmartWhere** is a method that aims to make the `Queryable.Where` method smarter and is based on the foundations of .NET Core.
+**SmartWhere** is a method that aims to make the `Queryable.Where` method smarter and is based on the foundations of .NET.
 
 # Release
 
