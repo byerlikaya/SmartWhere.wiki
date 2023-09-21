@@ -20,4 +20,3 @@ Post your questions on [github issues](https://github.com/byerlikaya/SmartWhere/
 
 * [Usage](https://github.com/byerlikaya/SmartWhere/wiki/1.-Usage)
 * [Details and Rules](https://github.com/byerlikaya/SmartWhere/wiki/2.-Details-and-Rules)
-* [Scenario](https://github.com/byerlikaya/SmartWhere/wiki/2.-Details-and-Rules#scenario)
