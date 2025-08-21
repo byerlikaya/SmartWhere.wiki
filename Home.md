@@ -1,63 +1,63 @@
-# 🏠 SmartWhere Wiki - Ana Sayfa
+# 🏠 SmartWhere Wiki - Home Page
 
-**SmartWhere** kütüphanesi için kapsamlı dokümantasyon ve kullanım kılavuzu.
+Comprehensive documentation and usage guide for the **SmartWhere** library.
 
-## 📚 Wiki İçeriği
+## 📚 Wiki Content
 
-### �� [Kullanım Kılavuzu](1.-Usage)
-- Kurulum ve temel kullanım
-- Hızlı başlangıç örnekleri
-- İlk projenizi oluşturma
+### 🚀 [Getting Started Guide](1.-Usage)
+- Installation and basic usage
+- Quick start examples
+- Creating your first project
 
-### 📋 [Detaylar ve Kurallar](2.-Details-and-Rules)
-- **ÖNEMLİ**: Tüm WhereClause kuralları
-- Attribute kullanım detayları
-- Property isimlendirme kuralları
-- Nested property desteği
+### �� [Details and Rules](2.-Details-and-Rules)
+- **IMPORTANT**: All WhereClause rules
+- Attribute usage details
+- Property naming rules
+- Nested property support
 
-### 🔧 [Gelişmiş Özellikler](3.-Advanced-Features)
-- TextualWhereClause detayları
-- ComparativeWhereClause kullanımı
-- Mantıksal operatörler
-- Performans optimizasyonları
+### �� [Advanced Features](3.-Advanced-Features)
+- TextualWhereClause details
+- ComparativeWhereClause usage
+- Logical operators
+- Performance optimizations
 
-### 📖 [API Referansı](4.-API-Reference)
-- Tüm attribute'lar
-- Enum değerleri
-- Extension method'lar
-- Interface tanımları
+### 📖 [API Reference](4.-API-Reference)
+- All attributes
+- Enum values
+- Extension methods
+- Interface definitions
 
-### 💡 [Örnekler ve Senaryolar](5.-Examples-and-Scenarios)
-- Gerçek dünya örnekleri
-- En iyi uygulamalar
-- Yaygın pattern'ler
-- Sorun giderme
+### 💡 [Examples and Scenarios](5.-Examples-and-Scenarios)
+- Real-world examples
+- Best practices
+- Common patterns
+- Troubleshooting
 
-### 🚨 [Sık Sorulan Sorular](6.-FAQ)
-- Yaygın sorunlar
-- Çözümler
-- Performans ipuçları
-- En iyi uygulamalar
+### 🚨 [Frequently Asked Questions](6.-FAQ)
+- Common issues
+- Solutions
+- Performance tips
+- Best practices
 
-## ⚠️ Önemli Notlar
+## ⚠️ Important Notes
 
-> **UYARI**: Bu Wiki'deki kurallar, özellikle [Detaylar ve Kurallar](2.-Details-and-Rules) sayfasındaki bilgiler, SmartWhere kütüphanesini doğru kullanmak için kritiktir.
+> **WARNING**: The rules in this Wiki, especially the information on the [Details and Rules](2.-Details-and-Rules) page, are critical for correctly using the SmartWhere library.
 
-## 🔗 Hızlı Linkler
+## �� Quick Links
 
 - **[GitHub Repository](https://github.com/byerlikaya/SmartWhere)**
 - **[NuGet Package](https://www.nuget.org/packages/SmartWhere)**
 - **[Issues](https://github.com/byerlikaya/SmartWhere/issues)**
 - **[Discussions](https://github.com/byerlikaya/SmartWhere/discussions)**
 
-## 📝 Katkıda Bulunma
+## 📝 Contributing
 
-Bu Wiki'yi geliştirmek için:
-1. GitHub'da issue açın
-2. Pull request gönderin
-3. Dokümantasyonu güncelleyin
+To improve this Wiki:
+1. Open an issue on GitHub
+2. Submit a pull request
+3. Update the documentation
 
 ---
 
-**Son Güncelleme**: 2025-01-16  
-**Versiyon**: 2.2.2.1
+**Last Updated**: 2025-01-16  
+**Version**: 2.2.2.1
