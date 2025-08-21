@@ -1,22 +1,63 @@
-# Welcome to the SmartWhere Wiki
+# 🏠 SmartWhere Wiki - Home Page
 
-It intelligently filters a sequence of items in a simple and practical way.
+Comprehensive documentation and usage guide for the **SmartWhere** library.
 
-**SmartWhere** is a method that aims to make the `Queryable.Where` method smarter and is based on the foundations of .NET.
+## 📚 Wiki Content
 
-# Release
+### 🚀 [Getting Started Guide](1.-Usage.md)
+- Installation and basic usage
+- Quick start examples
+- Creating your first project
 
-See [Releases](https://github.com/byerlikaya/SmartWhere/releases)
+### 📋 [Details and Rules](2.-Details-and-Rules.md)
+- **IMPORTANT**: All WhereClause rules
+- Attribute usage details
+- Property naming rules
+- Nested property support
 
-# Help and support
+### 🔧 [Advanced Features](3.-Advanced-Features.md)
+- TextualWhereClause details
+- ComparativeWhereClause usage
+- Logical operators
+- Performance optimizations
 
-You can contact me for any kind of assistance.
+### 📖 [API Reference](4.-API-Reference.md)
+- All attributes
+- Enum values
+- Extension methods
+- Interface definitions
 
-Email : b.yerlikaya@outlook.com
+### 💡 [Examples and Scenarios](5.-Examples-and-Scenarios.md)
+- Real-world examples
+- Best practices
+- Common patterns
+- Troubleshooting
 
-Post your questions on [github issues](https://github.com/byerlikaya/SmartWhere/issues)
+### 🚨 [Frequently Asked Questions](6.-FAQ.md)
+- Common issues
+- Solutions
+- Performance tips
+- Best practices
 
-# Contents
+## ⚠️ Important Notes
 
-* [Usage](https://github.com/byerlikaya/SmartWhere/wiki/1.-Usage)
-* [Details and Rules](https://github.com/byerlikaya/SmartWhere/wiki/2.-Details-and-Rules)
+> **WARNING**: The rules in this Wiki, especially the information on the [Details and Rules](2.-Details-and-Rules.md) page, are critical for correctly using the SmartWhere library.
+
+## 🔗 Quick Links
+
+- **[GitHub Repository](https://github.com/byerlikaya/SmartWhere)**
+- **[NuGet Package](https://www.nuget.org/packages/SmartWhere)**
+- **[Issues](https://github.com/byerlikaya/SmartWhere/issues)**
+- **[Discussions](https://github.com/byerlikaya/SmartWhere/discussions)**
+
+## 📝 Contributing
+
+To improve this Wiki:
+1. Open an issue on GitHub
+2. Submit a pull request
+3. Update the documentation
+
+---
+
+**Last Updated**: 2025-01-16  
+**Version**: 2.2.2.1
